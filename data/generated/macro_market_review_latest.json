@@ -2,7 +2,7 @@
   "summary": {
     "approved": 200,
     "rejected": 1504,
-    "structure_valid_rules_required": 497
+    "structure_valid_rules_required": 509
   },
   "approved_contracts": 200,
   "signal_eligible": false,
