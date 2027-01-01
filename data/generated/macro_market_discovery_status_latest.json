@@ -1,8 +1,8 @@
 {
-  "discovered_at": "2027-01-01T06:53:38.989085+00:00",
-  "unique_candidates": 2154,
+  "discovered_at": "2027-01-01T19:52:37.733482+00:00",
+  "unique_candidates": 2150,
   "venue_counts": {
-    "kalshi": 2127,
+    "kalshi": 2123,
     "polymarket": 27
   },
   "errors": {},
